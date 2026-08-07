@@ -195,7 +195,7 @@
     "@nestjs/testing": "^10.3.2",
     "@parcel/transformer-inline-string": "^2.7.0",
     "@parcel/transformer-svg-react": "^2.7.0",
-    "@playwright/test": "^1.43.0",
+    "@playwright/test": "^1.62.1",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.3.0",
     "@trivago/prettier-plugin-sort-imports": "^3.3.0",
