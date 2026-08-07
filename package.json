@@ -173,7 +173,7 @@
     "remove-markdown": "^0.5.2",
     "rimraf": "^3.0.2",
     "sanitize-html": "^2.13.1",
-    "slackify-markdown": "^4.4.0",
+    "slackify-markdown": "^5.0.0",
     "socket.io": "^4.8.1",
     "socket.io-client": "^4.7.5",
     "string-to-color": "^2.2.2",
