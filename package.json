@@ -91,7 +91,7 @@
     "@socket.io/redis-adapter": "^8.3.0",
     "@types/humanparser": "^1.1.8",
     "@types/marked": "^5.0.1",
-    "@types/mustache": "^4.2.5",
+    "@types/mustache": "^4.2.6",
     "@types/pubsub-js": "^1.8.6",
     "@uiw/codemirror-theme-vscode": "^4.21.13",
     "@uiw/react-codemirror": "^4.21.13",
