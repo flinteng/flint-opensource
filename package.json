@@ -55,7 +55,7 @@
     "migration:skip": "npm run ts-node node_modules/typeorm/cli.js migration:run -- -d backend/typeorm.config.ts --fake"
   },
   "dependencies": {
-    "@amplitude/analytics-browser": "^1.9.1",
+    "@amplitude/analytics-browser": "^2.45.5",
     "@ant-design/icons": "^4.7.0",
     "@bugsnag/js": "^7.20.0",
     "@bugsnag/plugin-express": "^7.19.0",
