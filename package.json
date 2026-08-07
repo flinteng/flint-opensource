@@ -153,7 +153,7 @@
     "qs": "^6.13.1",
     "query-string": "^9.1.1",
     "querystring-es3": "^0.2.1",
-    "quill": "^2.0.2",
+    "quill": "^2.0.3",
     "randomstring": "^1.2.3",
     "react": "^18.2.0",
     "react-autosave": "^0.4.2",
