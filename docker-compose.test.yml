@@ -1,0 +1,26 @@
+version: "3.9"
+services:
+  dbtest:
+    build:
+      context: dbtest
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: flint_testing
+    ports:
+      - 5432:5432
+  backendtest:
+    build:
+      context: ./
+    ports:
+      - "8080:8080"
+    environment:
+      - POSTGRES_HOST=dbtest
+      - POSTGRES_DATABASE=flint
+      - POSTGRES_USERNAME=postgres
+      - POSTGRES_PASSWORD=postgres
+      - NODE_ENV=testing
+      - SESSION_SECRET_KEY=ABC
+      - PORT=8080
+      - FLINT_WEB_URL=https://stage.flintapp.io
