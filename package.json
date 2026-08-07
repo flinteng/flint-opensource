@@ -94,7 +94,7 @@
     "@types/mustache": "^4.2.5",
     "@types/pubsub-js": "^1.8.6",
     "@uiw/codemirror-theme-vscode": "^4.21.13",
-    "@uiw/react-codemirror": "^4.21.13",
+    "@uiw/react-codemirror": "^4.25.11",
     "antd": "^5.9.0",
     "archiver": "^5.3.2",
     "axios": "^1.8.4",
