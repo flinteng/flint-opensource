@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react",
+    "target": "es2017",
+    "lib": ["es2021", "dom"],
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": false,
+    "noImplicitAny": false,
+    "noImplicitThis": true,
+    "strictBindCallApply": false,
+    "forceConsistentCasingInFileNames": false,
+    "noFallthroughCasesInSwitch": false,
+    "esModuleInterop": true,
+    "paths": {
+      "@backend/*": ["./backend/*"],
+      "@shared/*": ["./shared/*"],
+      "@web/*": ["./web/*"],
+      "@client-gen/*": ["./client-gen/*"],
+      "@client/*": ["./client/*"],
+    }
+  },
+  "include": ["backend", "shared", "web", "client", "client-gen", "e2e"]
+}
