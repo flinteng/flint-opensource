@@ -61,7 +61,7 @@
     "@bugsnag/plugin-express": "^7.19.0",
     "@bugsnag/plugin-react": "^7.19.0",
     "@codemirror/lang-json": "^6.0.1",
-    "@emoji-mart/data": "^1.1.2",
+    "@emoji-mart/data": "^1.2.1",
     "@emoji-mart/react": "^1.1.1",
     "@highlight-run/react": "^3.2.1",
     "@honeycombio/opentelemetry-node": "^0.6.1",
