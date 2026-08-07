@@ -209,7 +209,7 @@
     "@types/jsonwebtoken": "^9.0.7",
     "@types/lodash": "^4.14.187",
     "@types/memorystream": "^0.3.4",
-    "@types/node": "^16.18.121",
+    "@types/node": "^26.1.2",
     "@types/papaparse": "^5.3.14",
     "@types/passport-google-oauth2": "^0.1.5",
     "@types/passport-local": "^1.0.34",
