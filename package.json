@@ -198,7 +198,7 @@
     "@playwright/test": "^1.43.0",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.3.0",
-    "@trivago/prettier-plugin-sort-imports": "^3.3.0",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
     "@types/archiver": "^5.3.4",
     "@types/bcryptjs": "^2.4.2",
     "@types/compression": "^1.7.5",
