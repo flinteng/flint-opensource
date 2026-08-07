@@ -149,7 +149,7 @@
     "pg": "^8.14.1",
     "pluralize": "^8.0.0",
     "postgres": "^3.4.4",
-    "pubsub-js": "^1.9.4",
+    "pubsub-js": "^1.9.5",
     "qs": "^6.13.1",
     "query-string": "^9.1.1",
     "querystring-es3": "^0.2.1",
