@@ -161,7 +161,7 @@
     "react-copy-to-clipboard": "^5.1.0",
     "react-dom": "^18.2.0",
     "react-google-charts": "^4.0.0",
-    "react-loader-spinner": "^5.4.5",
+    "react-loader-spinner": "^8.0.2",
     "react-markdown": "^9.0.1",
     "react-portal": "^4.2.2",
     "react-responsive": "^10.0.0",
