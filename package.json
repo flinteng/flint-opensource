@@ -150,7 +150,7 @@
     "pluralize": "^8.0.0",
     "postgres": "^3.4.4",
     "pubsub-js": "^1.9.4",
-    "qs": "^6.13.1",
+    "qs": "^6.15.3",
     "query-string": "^9.1.1",
     "querystring-es3": "^0.2.1",
     "quill": "^2.0.2",
