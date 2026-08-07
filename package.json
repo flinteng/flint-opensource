@@ -212,7 +212,7 @@
     "@types/node": "^16.18.121",
     "@types/papaparse": "^5.3.14",
     "@types/passport-google-oauth2": "^0.1.5",
-    "@types/passport-local": "^1.0.34",
+    "@types/passport-local": "^1.0.38",
     "@types/passport-microsoft": "^1.0.3",
     "@types/pdfkit": "^0.13.5",
     "@types/pluralize": "^0.0.30",
