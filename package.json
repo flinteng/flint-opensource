@@ -65,7 +65,7 @@
     "@emoji-mart/react": "^1.1.1",
     "@highlight-run/react": "^3.2.1",
     "@honeycombio/opentelemetry-node": "^0.6.1",
-    "@mdxeditor/editor": "^1.13.2",
+    "@mdxeditor/editor": "^4.2.0",
     "@nestjs/axios": "^3.1.2",
     "@nestjs/bull": "^10.1.0",
     "@nestjs/cache-manager": "^2.2.1",
