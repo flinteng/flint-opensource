@@ -82,7 +82,7 @@
     "@nestjs/typeorm": "^10.0.2",
     "@nestjs/websockets": "^10.3.8",
     "@opentelemetry/auto-instrumentations-node": "^0.41.1",
-    "@opentelemetry/instrumentation-nestjs-core": "^0.42.0",
+    "@opentelemetry/instrumentation-nestjs-core": "^0.67.0",
     "@react-hook/size": "^2.1.2",
     "@sendgrid/mail": "^8.1.4",
     "@slack/oauth": "^2.6.0",
