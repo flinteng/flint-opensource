@@ -67,7 +67,7 @@
     "@honeycombio/opentelemetry-node": "^0.6.1",
     "@mdxeditor/editor": "^1.13.2",
     "@nestjs/axios": "^3.1.2",
-    "@nestjs/bull": "^10.1.0",
+    "@nestjs/bull": "^11.0.4",
     "@nestjs/cache-manager": "^2.2.1",
     "@nestjs/common": "^10.3.2",
     "@nestjs/config": "^3.2.0",
