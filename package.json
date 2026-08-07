@@ -192,7 +192,7 @@
     "@babel/preset-typescript": "^7.24.7",
     "@nestjs/cli": "^10.3.2",
     "@nestjs/schematics": "^10.1.4",
-    "@nestjs/testing": "^10.3.2",
+    "@nestjs/testing": "^10.4.22",
     "@parcel/transformer-inline-string": "^2.7.0",
     "@parcel/transformer-svg-react": "^2.7.0",
     "@playwright/test": "^1.43.0",
