@@ -141,7 +141,7 @@
     "papaparse": "^5.4.1",
     "parcel": "^2.7.0",
     "passport": "^0.7.0",
-    "passport-auth-token": "^1.0.1",
+    "passport-auth-token": "^2.0.4",
     "passport-google-oauth2": "^0.2.0",
     "passport-json": "^1.2.0",
     "passport-microsoft": "^1.0.0",
