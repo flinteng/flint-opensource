@@ -115,7 +115,7 @@
     "ellipsize": "^0.5.1",
     "emoji-picker-react": "^4.12.2",
     "eslint-config-standard-with-typescript": "^43.0.1",
-    "eventemitter3": "^5.0.0",
+    "eventemitter3": "^5.0.4",
     "express": "^4.21.2",
     "express-session": "^1.18.1",
     "form-data": "^4.0.0",
